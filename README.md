@@ -1,6 +1,6 @@
 # Lakehouse Data Platform & Real-Time Anomaly Engine
 
-> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md)** and the **[hands-on walkthrough](docs/WALKTHROUGH.md).** The guide walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
 
 Streaming and batch lakehouse without Lambda: Kinesis and Firehose into a bronze/silver/gold S3 lake, with a rolling z-score anomaly detector.
 
